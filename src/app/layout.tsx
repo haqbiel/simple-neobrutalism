@@ -10,13 +10,26 @@ const spaceGrotesk = Space_Grotesk({
 
 export const metadata: Metadata = {
   title: "John Doe | Fullstack Developer",
-  description: "Portfolio of John Doe, a Junior Fullstack Developer specializing in modern web technologies, backend logic, and frontend creativity.",
+  description: "Portfolio of John Doe, a Junior Fullstack Developer.",
   openGraph: {
     title: "John Doe | Fullstack Developer",
     description: "Portfolio of John Doe, a Junior Fullstack Developer.",
-    type: "profile",
-    url: "https://johndoe-portfolio.com", // Placeholder
-  }
+    url: "https://simple-neobrutalism.vercel.app/",
+    type: "website",
+    images: [
+      {
+        url: "https://www.upload.ee/image/19583551/Screenshot_2026-07-25_234545.png",
+        width: 1887,
+        height: 901,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "John Doe | Fullstack Developer",
+    description: "Portfolio of John Doe, a Junior Fullstack Developer.",
+    images: ["https://www.upload.ee/image/19583551/Screenshot_2026-07-25_234545.png"],
+  },
 };
 
 export default function RootLayout({
